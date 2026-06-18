@@ -1,0 +1,3 @@
+company_name,isin,nse_symbol,bse_code,exchange,yahoo_ticker,app_sector,app_subsector,market_cap,is_active
+Example Company,INE000000000,EXAMPLE,500000,NSE,EXAMPLE.NS,"IT & Technology",Software,,1
+Example Company,INE000000000,EXAMPLE,500000,BSE,500000.BO,"IT & Technology",Software,,1

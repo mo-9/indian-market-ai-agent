@@ -1,0 +1,79 @@
+company_name,isin,nse_symbol,bse_code,exchange,yahoo_ticker,app_sector,app_subsector,is_active
+Reliance Industries Limited,INE002A01018,RELIANCE,500325,NSE,RELIANCE.NS,"Oil, Gas & Energy",Conglomerate,1
+Reliance Industries Limited,INE002A01018,RELIANCE,500325,BSE,RELIANCE.BO,"Oil, Gas & Energy",Conglomerate,1
+Tata Consultancy Services Limited,INE467B01029,TCS,532540,NSE,TCS.NS,IT & Technology,IT Services,1
+Tata Consultancy Services Limited,INE467B01029,TCS,532540,BSE,TCS.BO,IT & Technology,IT Services,1
+HDFC Bank Limited,INE040A01034,HDFCBANK,500180,NSE,HDFCBANK.NS,Banks,Private Bank,1
+HDFC Bank Limited,INE040A01034,HDFCBANK,500180,BSE,HDFCBANK.BO,Banks,Private Bank,1
+ICICI Bank Limited,INE090A01021,ICICIBANK,532174,NSE,ICICIBANK.NS,Banks,Private Bank,1
+ICICI Bank Limited,INE090A01021,ICICIBANK,532174,BSE,ICICIBANK.BO,Banks,Private Bank,1
+Infosys Limited,INE009A01021,INFY,500209,NSE,INFY.NS,IT & Technology,IT Services,1
+Infosys Limited,INE009A01021,INFY,500209,BSE,INFY.BO,IT & Technology,IT Services,1
+ITC Limited,INE154A01025,ITC,500875,NSE,ITC.NS,FMCG & Consumer,Consumer Goods,1
+ITC Limited,INE154A01025,ITC,500875,BSE,ITC.BO,FMCG & Consumer,Consumer Goods,1
+State Bank of India,INE062A01020,SBIN,500112,NSE,SBIN.NS,Banks,PSU Bank,1
+State Bank of India,INE062A01020,SBIN,500112,BSE,SBIN.BO,Banks,PSU Bank,1
+Bharti Airtel Limited,INE397D01024,BHARTIARTL,532454,NSE,BHARTIARTL.NS,Telecom,Operator,1
+Bharti Airtel Limited,INE397D01024,BHARTIARTL,532454,BSE,BHARTIARTL.BO,Telecom,Operator,1
+Larsen & Toubro Limited,INE018A01030,LT,500510,NSE,LT.NS,Infrastructure & Construction,EPC,1
+Larsen & Toubro Limited,INE018A01030,LT,500510,BSE,LT.BO,Infrastructure & Construction,EPC,1
+Axis Bank Limited,INE238A01034,AXISBANK,532215,NSE,AXISBANK.NS,Banks,Private Bank,1
+Axis Bank Limited,INE238A01034,AXISBANK,532215,BSE,AXISBANK.BO,Banks,Private Bank,1
+Kotak Mahindra Bank Limited,INE237A01028,KOTAKBANK,500247,NSE,KOTAKBANK.NS,Banks,Private Bank,1
+Kotak Mahindra Bank Limited,INE237A01028,KOTAKBANK,500247,BSE,KOTAKBANK.BO,Banks,Private Bank,1
+Hindustan Unilever Limited,INE030A01027,HINDUNILVR,500696,NSE,HINDUNILVR.NS,FMCG & Consumer,Consumer Goods,1
+Hindustan Unilever Limited,INE030A01027,HINDUNILVR,500696,BSE,HINDUNILVR.BO,FMCG & Consumer,Consumer Goods,1
+Bajaj Finance Limited,INE296A01024,BAJFINANCE,500034,NSE,BAJFINANCE.NS,Financial Services,NBFC,1
+Bajaj Finance Limited,INE296A01024,BAJFINANCE,500034,BSE,BAJFINANCE.BO,Financial Services,NBFC,1
+Asian Paints Limited,INE021A01026,ASIANPAINT,500820,NSE,ASIANPAINT.NS,Chemicals,Paints,1
+Asian Paints Limited,INE021A01026,ASIANPAINT,500820,BSE,ASIANPAINT.BO,Chemicals,Paints,1
+Maruti Suzuki India Limited,INE585B01010,MARUTI,532500,NSE,MARUTI.NS,Auto & Auto Ancillary,Cars,1
+Maruti Suzuki India Limited,INE585B01010,MARUTI,532500,BSE,MARUTI.BO,Auto & Auto Ancillary,Cars,1
+Sun Pharmaceutical Industries Limited,INE044A01036,SUNPHARMA,524715,NSE,SUNPHARMA.NS,Pharma & Healthcare,Pharma,1
+Sun Pharmaceutical Industries Limited,INE044A01036,SUNPHARMA,524715,BSE,SUNPHARMA.BO,Pharma & Healthcare,Pharma,1
+Titan Company Limited,INE280A01028,TITAN,500114,NSE,TITAN.NS,Retail,Jewellery,1
+Titan Company Limited,INE280A01028,TITAN,500114,BSE,TITAN.BO,Retail,Jewellery,1
+UltraTech Cement Limited,INE481G01011,ULTRACEMCO,532538,NSE,ULTRACEMCO.NS,Cement & Building Materials,Cement,1
+UltraTech Cement Limited,INE481G01011,ULTRACEMCO,532538,BSE,ULTRACEMCO.BO,Cement & Building Materials,Cement,1
+NTPC Limited,INE733E01010,NTPC,532555,NSE,NTPC.NS,Power & Utilities,Power Generation,1
+NTPC Limited,INE733E01010,NTPC,532555,BSE,NTPC.BO,Power & Utilities,Power Generation,1
+Power Grid Corporation of India Limited,INE752E01010,POWERGRID,532898,NSE,POWERGRID.NS,Power & Utilities,Transmission,1
+Power Grid Corporation of India Limited,INE752E01010,POWERGRID,532898,BSE,POWERGRID.BO,Power & Utilities,Transmission,1
+Tata Steel Limited,INE081A01020,TATASTEEL,500470,NSE,TATASTEEL.NS,Metals & Mining,Steel,1
+Tata Steel Limited,INE081A01020,TATASTEEL,500470,BSE,TATASTEEL.BO,Metals & Mining,Steel,1
+JSW Steel Limited,INE019A01038,JSWSTEEL,500228,NSE,JSWSTEEL.NS,Metals & Mining,Steel,1
+JSW Steel Limited,INE019A01038,JSWSTEEL,500228,BSE,JSWSTEEL.BO,Metals & Mining,Steel,1
+Hindalco Industries Limited,INE038A01020,HINDALCO,500440,NSE,HINDALCO.NS,Metals & Mining,Aluminium,1
+Hindalco Industries Limited,INE038A01020,HINDALCO,500440,BSE,HINDALCO.BO,Metals & Mining,Aluminium,1
+Tata Motors Limited,INE155A01022,TMCV,500570,NSE,TMCV.NS,Auto & Auto Ancillary,Automobile,1
+Tata Motors Limited,INE155A01022,TMCV,544569,BSE,TMCV.BO,Auto & Auto Ancillary,Automobile,1
+Mahindra & Mahindra Limited,INE101A01026,M&M,500520,NSE,M&M.NS,Auto & Auto Ancillary,Automobile,1
+Mahindra & Mahindra Limited,INE101A01026,M&M,500520,BSE,M&M.BO,Auto & Auto Ancillary,Automobile,1
+Wipro Limited,INE075A01022,WIPRO,507685,NSE,WIPRO.NS,IT & Technology,IT Services,1
+Wipro Limited,INE075A01022,WIPRO,507685,BSE,WIPRO.BO,IT & Technology,IT Services,1
+HCL Technologies Limited,INE860A01027,HCLTECH,532281,NSE,HCLTECH.NS,IT & Technology,IT Services,1
+HCL Technologies Limited,INE860A01027,HCLTECH,532281,BSE,HCLTECH.BO,IT & Technology,IT Services,1
+Tech Mahindra Limited,INE669C01036,TECHM,532755,NSE,TECHM.NS,IT & Technology,IT Services,1
+Tech Mahindra Limited,INE669C01036,TECHM,532755,BSE,TECHM.BO,IT & Technology,IT Services,1
+Adani Ports and Special Economic Zone Limited,INE742F01042,ADANIPORTS,532921,NSE,ADANIPORTS.NS,Logistics & Transportation,Ports,1
+Adani Ports and Special Economic Zone Limited,INE742F01042,ADANIPORTS,532921,BSE,ADANIPORTS.BO,Logistics & Transportation,Ports,1
+Oil and Natural Gas Corporation Limited,INE213A01029,ONGC,500312,NSE,ONGC.NS,"Oil, Gas & Energy",Exploration,1
+Oil and Natural Gas Corporation Limited,INE213A01029,ONGC,500312,BSE,ONGC.BO,"Oil, Gas & Energy",Exploration,1
+Coal India Limited,INE522F01014,COALINDIA,533278,NSE,COALINDIA.NS,Metals & Mining,Coal Mining,1
+Coal India Limited,INE522F01014,COALINDIA,533278,BSE,COALINDIA.BO,Metals & Mining,Coal Mining,1
+Grasim Industries Limited,INE047A01021,GRASIM,500300,NSE,GRASIM.NS,Cement & Building Materials,Diversified Materials,1
+Grasim Industries Limited,INE047A01021,GRASIM,500300,BSE,GRASIM.BO,Cement & Building Materials,Diversified Materials,1
+Cipla Limited,INE059A01026,CIPLA,500087,NSE,CIPLA.NS,Pharma & Healthcare,Pharma,1
+Cipla Limited,INE059A01026,CIPLA,500087,BSE,CIPLA.BO,Pharma & Healthcare,Pharma,1
+Dr. Reddy's Laboratories Limited,INE089A01031,DRREDDY,500124,NSE,DRREDDY.NS,Pharma & Healthcare,Pharma,1
+Dr. Reddy's Laboratories Limited,INE089A01031,DRREDDY,500124,BSE,DRREDDY.BO,Pharma & Healthcare,Pharma,1
+Bajaj Auto Limited,INE917I01010,BAJAJ-AUTO,532977,NSE,BAJAJ-AUTO.NS,Auto & Auto Ancillary,Two Wheelers,1
+Bajaj Auto Limited,INE917I01010,BAJAJ-AUTO,532977,BSE,BAJAJ-AUTO.BO,Auto & Auto Ancillary,Two Wheelers,1
+Eicher Motors Limited,INE066A01021,EICHERMOT,505200,NSE,EICHERMOT.NS,Auto & Auto Ancillary,Two Wheelers,1
+Eicher Motors Limited,INE066A01021,EICHERMOT,505200,BSE,EICHERMOT.BO,Auto & Auto Ancillary,Two Wheelers,1
+Apollo Hospitals Enterprise Limited,INE437A01024,APOLLOHOSP,508869,NSE,APOLLOHOSP.NS,Pharma & Healthcare,Hospitals,1
+Apollo Hospitals Enterprise Limited,INE437A01024,APOLLOHOSP,508869,BSE,APOLLOHOSP.BO,Pharma & Healthcare,Hospitals,1
+DLF Limited,INE271C01023,DLF,532868,NSE,DLF.NS,Real Estate,Developer,1
+DLF Limited,INE271C01023,DLF,532868,BSE,DLF.BO,Real Estate,Developer,1
+Godrej Properties Limited,INE484J01027,GODREJPROP,533150,NSE,GODREJPROP.NS,Real Estate,Developer,1
+Godrej Properties Limited,INE484J01027,GODREJPROP,533150,BSE,GODREJPROP.BO,Real Estate,Developer,1
